@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.main-header {
+    background-color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7); /* Transparent background */
+    backdrop-filter: blur(10px); /* Blur effect */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin: 0 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+.logo img {
+    max-width: 150px;
+}
+
+.courses {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgb(58, 83, 226);
+}
+
+.courses h2 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    margin-top: 10%;
+    font-weight: 900;
+    color: black;
+}
+
+.course-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.course-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 220px;
+    margin: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: black;
+}
+
+.course-card p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+/* View All Courses Button */
+.btn-view-all {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: transparent;
+    border: 2px solid #e5c68f;
+    color: #1a1a1a;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-view-all:hover {
+    background-color: #e5c68f;
+}
+
+/* Responsive Design - Media Queries */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 0 10px;
+    }
+
+    .nav-links a {
+        font-size: 1.4rem;
+    }
+
+    .logo img {
+        width: 180px;
+    }
+
+    .courses h2 {
+        font-size: 2rem;
+    }
+
+    .course-card {
+        max-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide menu for small screens */
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .courses h2 {
+        font-size: 1.6rem;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .courses h2 {
+        font-size: 1.5rem;
+    }
+
+    .course-card {
+        max-width: 160px;
+    }
+
+    .image-container {
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .image {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        height: auto;
+    }
+
+    .btn-view-all {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+}

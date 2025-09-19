@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.main-header {
+    background-color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7); /* Transparent background */
+    backdrop-filter: blur(10px); /* Blur effect */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin: 0 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+.logo img {
+    max-width: 150px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: rgb(58, 83, 226);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 10px;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(20%);
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-top: 5%;
+    font-weight: 900;
+    color: black;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin: 20px 0;
+}
+
+.buttons a {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+    max-width: 200px;
+    text-decoration: none;
+    border: solid 2px white;
+    color: black;
+}
+
+.buttons a:hover {
+    background-color: rgb(94, 90, 90);
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    margin-top: 5%;
+}
+
+/* Styling for the left side */
+.left-side {
+    flex: 1;
+    padding: 30px 20px;
+    backdrop-filter: blur(15px);
+    margin-left: 10%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+}
+
+.left-side h1 {
+    color: white;
+    font-weight: 900;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.left-side p {
+    color: white;
+    font-size: 18px;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.button a {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    display: inline-block;
+    text-align: center;
+    max-width: 200px;
+    text-decoration: none;
+    border: solid 2px white;
+    color: black;
+}
+
+.button a:hover {
+    background-color: rgb(94, 90, 90);
+}
+
+/* Styling for the right side */
+.right-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+}
+
+.right-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Footer styling */
+.main-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.main-footer p {
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+.main-footer span {
+    color: #007bff;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar .nav-links {
+        margin-bottom: 10px;
+    }
+
+    .box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left-side {
+        margin: 0;
+        width: 100%;
+    }
+
+    .right-side {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .box {
+        padding: 10px;
+        margin-top: 5%;
+    }
+
+    .left-side, .right-side {
+        width: 100%;
+        margin: 0;
+    }
+
+    .buttons a {
+        max-width: 100%;
+        width: auto;
+    }
+}

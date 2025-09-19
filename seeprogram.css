@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.main-header {
+    background-color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7); /* Transparent background */
+    backdrop-filter: blur(10px); /* Blur effect */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin: 0 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+.logo img {
+    max-width: 150px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 100px 10px;
+    background-color: rgb(58, 83, 226);
+}
+
+.welcome h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    margin-top: 10%;
+    font-weight: 900;
+}
+
+.welcome p {
+    font-size: 18px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.signature {
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.about-content {
+    padding: 25px;
+    background-color: rgb(58, 83, 226);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Styling the Box */
+.box {
+    background-color: white; /* Slightly darker than the background */
+    border-radius: 10px; /* Rounded corners */
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Transition for smooth effect */
+}
+
+/* Hover Effect */
+.box:hover {
+    transform: translateY(-5px); /* Lift effect */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Increase shadow on hover */
+}
+
+.box h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #f1c40f; /* Highlighted heading */
+}
+
+.box p, .box ul {
+    font-size: 18px;
+    line-height: 1.8;
+    color: black; /* Lighter text for readability */
+}
+
+.box ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.box ul li {
+    margin-bottom: 10px;
+}
+
+/* Responsive Design - Media Queries */
+@media (max-width: 1024px) {
+    .welcome h2 {
+        font-size: 1.8rem;
+    }
+
+    .welcome p {
+        font-size: 16px;
+    }
+
+    .box h3 {
+        font-size: 28px;
+    }
+
+    .box p, .box ul {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide menu for small screens */
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .welcome h2 {
+        font-size: 1.6rem;
+    }
+
+    .welcome p {
+        font-size: 14px;
+    }
+
+    .box h3 {
+        font-size: 24px;
+    }
+
+    .box p, .box ul {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome {
+        padding: 70px 10px; /* Reduced padding for smaller screens */
+    }
+
+    .welcome h2 {
+        font-size: 1.4rem;
+    }
+
+    .welcome p {
+        font-size: 12px;
+    }
+
+    .box h3 {
+        font-size: 22px;
+    }
+
+    .box p, .box ul {
+        font-size: 12px;
+    }
+}

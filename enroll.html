@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="enroll.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <ul class="nav-links left-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="admission.html">ADMISSION</a></li>
+                
+           
+            </ul>
+            <div class="logo">
+                <img src="./pads.png" alt="University Logo">
+            </div>
+            <ul class="nav-links right-links">
+                <li><a href="#">STRUCTURE</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    
+    <section class="admission-requirements">
+        <h2>Admission Requirements</h2>
+        <p>To be considered for admission, students must meet the following requirements:</p>
+       
+    </section>
+
+    <section class="info-request">
+        <h2>Request More Information</h2>
+        <form action="#" method="POST" class="request-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="program">Program of Interest</label>
+                <select id="program" name="program">
+                    <option value="biochemistry">Bread & pastry</option>
+                    <option value="history">History</option>
+                    <option value="human-sciences">Human Sciences</option>
+                    <option value="earth-sciences">Earth Sciences</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Additional Information</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Submit</button>
+        </form>
+    </section>
+ 
+    
+    <footer class="main-footer">
+        <p>&copy;© 2023 St. Cecilia's College-Cebu, Inc. <br> </p>
+<p> Design: <span>SCC-BSIT</p> </span> 
+    </footer>
+    
+</body>
+</html>
